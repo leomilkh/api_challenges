@@ -1,0 +1,21 @@
+{
+  "name": "apichallenges-tests",
+  "version": "1.0.0",
+  "description": "API tests for API Challenges built with Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:get": "playwright test --grep @get",
+    "test:head": "playwright test --grep @head",
+    "test:options": "playwright test --grep @options",
+    "test:post": "playwright test --grep @post",
+    "test:put": "playwright test --grep @put",
+    "test:patch": "playwright test --grep @patch",
+    "test:delete": "playwright test --grep @delete",
+    "report": "playwright show-report"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.63.0"
+  }
+}
